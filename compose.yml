@@ -1,0 +1,6 @@
+services:
+  baymax:
+    build: .
+    container_name: baymax
+    tty: true
+    stdin_open: true

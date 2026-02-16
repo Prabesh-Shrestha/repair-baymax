@@ -1,0 +1,3 @@
+baymax_filter_node:
+  ros__parameters:
+    window_size: 10
